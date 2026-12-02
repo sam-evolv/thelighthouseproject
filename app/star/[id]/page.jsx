@@ -1,11 +1,12 @@
 import Site from '@/components/Site';
-import { getStarById, displayName, starName, regionPhrase } from '@/lib/registry';
+import { displayName, starName, regionPhrase } from '@/lib/registry';
+import { findStar } from '@/lib/stars';
 
 // The gift link: server-rendered per star so WhatsApp/iMessage previews look
 // like the gift, then the client engine plays the arrival experience.
 export async function generateMetadata({ params }) {
   const { id } = await params;
-  const star = getStarById(id);
+  const star = await findStar(id);
   if (!star) {
     return {
       title: 'A light for you · The Wall of Light',

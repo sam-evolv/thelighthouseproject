@@ -1,5 +1,6 @@
 import { ImageResponse } from 'next/og';
-import { getStarById, starName, regionPhrase } from '@/lib/registry';
+import { starName, regionPhrase } from '@/lib/registry';
+import { findStar } from '@/lib/stars';
 
 export const alt = 'A star on the Wall of Light, Ballymun';
 export const size = { width: 1200, height: 630 };
@@ -9,7 +10,7 @@ export const contentType = 'image/png';
 // cross-flare, the name it carries and its registry number.
 export default async function OgImage({ params }) {
   const { id } = await params;
-  const star = getStarById(id);
+  const star = await findStar(id);
   const nm = star ? starName(star) : null;
   const no = star ? star.no : '—';
   const msg = star ? (star.msg.length > 90 ? star.msg.slice(0, 90) + '…' : star.msg) : 'A light for you on the Wall of Light.';

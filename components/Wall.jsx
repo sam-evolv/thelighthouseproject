@@ -89,7 +89,7 @@ export default function Wall() {
             <span className="forever-tag"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.2 1 2.5h6c0-1.3.3-1.8 1-2.5A6 6 0 0 0 12 3Z"></path><path d="M9 19h6M10 22h4"></path></svg>Once lit, your star never goes out</span>
           </div>
 
-          <p className="wall-note reveal">Working preview: name a star and watch it ignite in the sky, then send the note to whoever it shines for. On the live site every star is saved forever and gently reviewed, and every cent goes to programmes in Ballymun.</p>
+          <p className="wall-note reveal">Every star named here is kept forever: numbered, written with your message, and shining for everyone who visits, on any device, for as long as the Wall stands. Every cent goes to programmes in Ballymun.</p>
 
           <div className="faq reveal" id="faq">
             <p className="faq-lbl">Good to know</p>
