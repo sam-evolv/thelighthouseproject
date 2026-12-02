@@ -306,7 +306,8 @@
   .anchor{position:absolute;width:1px;background:linear-gradient(180deg,rgba(240,185,95,.6),transparent)}
   .an-a{left:calc(7% + 130px);top:calc(20% + 112px);height:52px}
   .an-b{right:calc(6% + 110px);bottom:calc(14% + 96px);height:44px;background:linear-gradient(0deg,rgba(240,185,95,.6),transparent)}
-  .msg-card[hidden],.anchor[hidden]{display:none}
+  .msg-card[hidden],.anchor[hidden],.latest-light[hidden]{display:none}
+  .latest-light{position:absolute;z-index:5;right:calc(6% + 110px);bottom:calc(14% + 140px);width:12px;height:12px;margin-right:-6px;margin-bottom:-6px;border-radius:99px;background:radial-gradient(circle at 50% 42%,#fff 0%,#FFF1CE 45%,var(--beam) 100%);box-shadow:0 0 12px 3px rgba(255,242,206,.9),0 0 34px 10px rgba(240,185,95,.5);animation:twinkle 4s ease-in-out infinite}
   .ex-light{position:absolute;z-index:5;left:calc(7% + 130px);top:calc(20% + 170px);width:11px;height:11px;margin-left:-5px;border-radius:99px;background:radial-gradient(circle at 50% 42%,#fff 0%,#FFF1CE 45%,var(--beam) 100%);box-shadow:0 0 12px 3px rgba(255,242,206,.9),0 0 34px 10px rgba(240,185,95,.5);animation:twinkle 4s ease-in-out infinite}
   .ex-light::after{content:"";position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1.5px dashed rgba(255,227,163,.6);animation:exRing 3.2s ease-in-out infinite}
   .toast{position:absolute;z-index:7;max-width:250px;background:rgba(13,24,42,.94);border:1px solid rgba(240,185,95,.4);border-radius:14px;padding:14px 16px;box-shadow:0 18px 40px rgba(0,0,0,.5);opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
@@ -928,7 +929,7 @@
     .hero-panel{min-height:88vh}
     .moon{left:9%;top:9%;width:36px;height:36px}
     .city{display:none}
-    .msg-b,.an-b{display:none}
+    .msg-b,.an-b,.latest-light{display:none}
     .foot-grid{grid-template-columns:1fr;gap:34px}
     .panel-controls{right:50%;transform:translateX(50%);flex-wrap:wrap;justify-content:center;width:max-content;max-width:92%}
     .plaque{display:none}

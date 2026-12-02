@@ -24,6 +24,7 @@ export default function Wall() {
               <span id="latestBy"></span>
             </div>
             <div className="anchor an-b" id="latestAnchor" hidden></div>
+            <span className="latest-light" id="latestLight" aria-hidden="true" hidden></span>
             <span className="field-hint"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>Tap to explore the whole sky</span>
           </div>
 
