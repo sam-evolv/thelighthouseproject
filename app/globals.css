@@ -818,6 +818,8 @@
   .cw-status{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;color:var(--amber-deep);background:#FFF7E6;border:1px solid rgba(240,185,95,.4);border-radius:99px;padding:8px 14px;margin-bottom:16px}
   .cw-pulse{width:8px;height:8px;border-radius:99px;background:var(--beam);animation:cwPulse 1.4s ease-in-out infinite}
   @keyframes cwPulse{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+  .cw-done{display:flex;width:100%;justify-content:center;margin-bottom:10px;padding:15px 22px;font-size:15px}
+  .cw-done[hidden]{display:none}
   .cw-reopen{display:flex;width:100%;justify-content:center;color:var(--ink);border:1px solid var(--line);background:var(--porcelain);margin-bottom:12px}
   .cw-reopen:hover{background:#ECE7DC}
   .cw-claim{text-align:left;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:12px}
