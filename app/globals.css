@@ -791,6 +791,10 @@
   .co-fld input:focus{border-color:var(--beam);background:#fff;box-shadow:0 0 0 3px rgba(240,185,95,.16)}
   .co-row{display:flex;gap:12px}
   .co-pay-btn{width:100%;justify-content:center}
+  .co-steps{list-style:none;display:flex;flex-direction:column;gap:10px;margin:0 0 20px;padding:0}
+  .co-steps li{display:flex;align-items:flex-start;gap:11px;font-size:13.5px;line-height:1.5;color:var(--ink-soft)}
+  .co-steps li b{color:var(--ink)}
+  .co-steps li i{font-style:normal;flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:99px;font-size:11.5px;font-weight:700;color:#231503;background:linear-gradient(180deg,#F7CA7C,var(--beam));margin-top:-1px}
   .co-secure{display:flex;align-items:center;justify-content:center;gap:7px;font-size:11.5px;color:var(--ink-soft);margin-top:14px;text-align:center}
 
   /* gift card extras */

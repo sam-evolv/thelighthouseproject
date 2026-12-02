@@ -9,16 +9,13 @@ export default function CheckoutOverlay() {
           <div className="co-reserve"><span className="dot" aria-hidden="true"></span><p id="coReserveTxt"></p></div>
           <div className="co-summary" id="coSummary"></div>
           <p className="co-impact" id="coImpact"></p>
-          <div className="co-pay">
-            <label className="co-fld"><span>Card number</span><input id="coCard" inputMode="numeric" placeholder="4242 4242 4242 4242" /></label>
-            <div className="co-row">
-              <label className="co-fld"><span>Expiry</span><input id="coExp" placeholder="MM / YY" /></label>
-              <label className="co-fld"><span>CVC</span><input id="coCvc" inputMode="numeric" placeholder="123" /></label>
-            </div>
-            <label className="co-fld"><span>Email for your receipt</span><input id="coEmail" type="email" placeholder="you@email.com" /></label>
-          </div>
-          <button className="btn btn-primary btn-lg co-pay-btn" type="button" id="coPay">Pay <span id="coAmt">&euro;15</span> &amp; light it<span className="arr">→</span></button>
-          <p className="co-secure"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="4" y="11" width="16" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Demo checkout · no real charge · every cent would go to Ballymun</p>
+          <ol className="co-steps">
+            <li><i>1</i><p>Tap the button below to open our GoFundMe page in a new tab.</p></li>
+            <li><i>2</i><p>Donate <b id="coAmtStep">&euro;15</b>, or whatever you can. GoFundMe will ask you for the amount.</p></li>
+            <li><i>3</i><p>Come back here. Your star will be glowing in the sky.</p></li>
+          </ol>
+          <a className="btn btn-primary btn-lg co-pay-btn" id="coPay" href="https://gofund.me/17342a2f7" target="_blank" rel="noopener"><span>Donate <span id="coAmt">&euro;15</span> on GoFundMe</span><span className="arr">→</span></a>
+          <p className="co-secure"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="4" y="11" width="16" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Payment is handled securely by GoFundMe</p>
         </div>
       </div>
     </>
