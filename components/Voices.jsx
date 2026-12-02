@@ -8,7 +8,7 @@ export default function Voices() {
               <p className="section-label">Voices from the project</p>
               <h2>What people tell us.</h2>
             </div>
-            <a href="https://www.instagram.com/lighthouseprojectballymun/" target="_blank" rel="noopener">More on Instagram →</a>
+            <a href="https://www.instagram.com/thelighthouseprojectfoundation/" target="_blank" rel="noopener">More on Instagram →</a>
           </div>
           <div className="log-grid">
             <article className="entry reveal">

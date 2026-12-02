@@ -9,6 +9,7 @@ import Values from './Values';
 import Programmes from './Programmes';
 import Plan from './Plan';
 import Gallery from './Gallery';
+import Home from './Home';
 import Voices from './Voices';
 import SkyOverlay from './SkyOverlay';
 import ArriveOverlay from './ArriveOverlay';
@@ -31,6 +32,7 @@ export default function Site({ starId = null }) {
       <Values />
       <Programmes />
       <Plan />
+      <Home />
       <Gallery />
       <Voices />
       <SkyOverlay />

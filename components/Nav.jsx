@@ -12,6 +12,7 @@ export default function Nav() {
             <li><a href="#story">Our story</a></li>
             <li><a href="#team">Team</a></li>
             <li><a href="#gallery">Community</a></li>
+            <li><a href="#home">Our new home</a></li>
             <li><a href="#wall">The Wall of Light</a></li>
           </ul>
           <a className="btn btn-primary btn-sm" href="#wall">Light a star<span className="arr">→</span></a>
