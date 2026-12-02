@@ -13,7 +13,7 @@ export default function ShareOverlay() {
           <div className="sc-frame" aria-hidden="true"></div>
           <div className="sc-rays" aria-hidden="true"></div>
           <div className="sc-hero" aria-hidden="true"><i></i></div>
-          <div className="sc-top" aria-hidden="true"><span>The Wall of Light · Ballymun</span><b id="shareNo">Star No. 413</b></div>
+          <div className="sc-top" aria-hidden="true"><span>The Wall of Light · Ballymun</span><b id="shareNo">Star No. 1</b></div>
           <div className="sc-sheen" aria-hidden="true"></div>
           <div className="sc-body">
             <p className="sc-eye" id="shareEye">This star is named</p>
