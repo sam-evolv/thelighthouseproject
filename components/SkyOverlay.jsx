@@ -5,7 +5,7 @@ export default function SkyOverlay() {
         <div className="sky-bar">
           <div className="ttl">
             <b>The Wall of Light</b>
-            <span><b id="skyCount">412</b> named stars · every one burns forever</span>
+            <span id="skyCount">Waiting for its first stars · every one will burn forever</span>
           </div>
           <div className="sky-search">
             <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>

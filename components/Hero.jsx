@@ -182,7 +182,7 @@ export default function Hero() {
               <a className="btn btn-primary btn-lg" href="#wall"><span className="flame"></span>Light your star<span className="arr">→</span></a>
               <button className="btn btn-ghost-night btn-lg" type="button" id="heroExplore">Explore the Wall</button>
             </div>
-            <p className="hero-badge"><span className="flame"></span><strong id="heroCount">412</strong> lights burning forever</p>
+            <p className="hero-badge"><span className="flame"></span><span id="heroCount">Be one of the first lights on the Wall</span></p>
             <p className="trust">Founded by <strong>Caoimhe Lynch</strong> in January 2024 · for hope, for memory, for Ballymun.</p>
           </div>
 

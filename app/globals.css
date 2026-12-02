@@ -306,6 +306,9 @@
   .anchor{position:absolute;width:1px;background:linear-gradient(180deg,rgba(240,185,95,.6),transparent)}
   .an-a{left:calc(7% + 130px);top:calc(20% + 112px);height:52px}
   .an-b{right:calc(6% + 110px);bottom:calc(14% + 96px);height:44px;background:linear-gradient(0deg,rgba(240,185,95,.6),transparent)}
+  .msg-card[hidden],.anchor[hidden]{display:none}
+  .ex-light{position:absolute;z-index:5;left:calc(7% + 130px);top:calc(20% + 170px);width:11px;height:11px;margin-left:-5px;border-radius:99px;background:radial-gradient(circle at 50% 42%,#fff 0%,#FFF1CE 45%,var(--beam) 100%);box-shadow:0 0 12px 3px rgba(255,242,206,.9),0 0 34px 10px rgba(240,185,95,.5);animation:twinkle 4s ease-in-out infinite}
+  .ex-light::after{content:"";position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1.5px dashed rgba(255,227,163,.6);animation:exRing 3.2s ease-in-out infinite}
   .toast{position:absolute;z-index:7;max-width:250px;background:rgba(13,24,42,.94);border:1px solid rgba(240,185,95,.4);border-radius:14px;padding:14px 16px;box-shadow:0 18px 40px rgba(0,0,0,.5);opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
   .toast.show{opacity:1;transform:translateY(0)}
   .toast p{font-family:var(--font-display);font-size:14.5px;line-height:1.4;color:#F1ECDF;margin-bottom:7px}
@@ -698,6 +701,12 @@
   .sky-star.anniv{animation:annivFlare 2.6s ease-in-out infinite}
   @keyframes annivFlare{0%,100%{box-shadow:0 0 12px 3px rgba(255,242,206,1),0 0 34px 9px rgba(240,185,95,.7),0 0 90px 22px rgba(240,185,95,.35)}50%{box-shadow:0 0 22px 6px rgba(255,246,218,1),0 0 64px 17px rgba(240,185,95,.95),0 0 150px 40px rgba(240,185,95,.5)}}
   .sky-star.tonight{box-shadow:0 0 14px 3px rgba(255,242,206,1),0 0 40px 10px rgba(240,185,95,.65),0 0 92px 24px rgba(240,185,95,.3)}
+  /* the example star: a soft dashed ring that breathes, inviting a tap */
+  .sky-star .ex-ring{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;border:1.5px dashed rgba(255,227,163,.6);pointer-events:none;animation:exRing 3.2s ease-in-out infinite}
+  .sky-name.example b{color:#FFE3A3}
+  .sky-name.example span{letter-spacing:.04em}
+  @keyframes exRing{0%,100%{transform:scale(.92);opacity:.5}50%{transform:scale(1.12);opacity:1}}
+  @media (prefers-reduced-motion:reduce){.sky-star .ex-ring{animation:none}}
   .hero-plaque .hp-eye{display:block;font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--beam);margin-bottom:6px}
   .faq{margin-top:36px;max-width:660px}
   .faq .faq-lbl{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px}
@@ -757,6 +766,7 @@
   .gift-fields{display:flex;flex-direction:column;gap:14px;margin-bottom:18px}
   .fld{display:flex;flex-direction:column;gap:6px}
   .fld[hidden]{display:none}
+  .recent-rail[hidden]{display:none}
   .fld-lbl{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--ink-soft)}
   .fld input{font-family:var(--font-body);font-size:15px;color:var(--ink);background:var(--porcelain);border:1px solid var(--line);border-radius:12px;padding:13px 16px;min-height:48px;outline:none;transition:border-color .2s,box-shadow .2s,background .2s}
   .fld input::placeholder{color:#9AA6B5}

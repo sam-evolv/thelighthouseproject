@@ -9,20 +9,21 @@ export default function Wall() {
               <h2>Light a star that shines forever.</h2>
               <p className="sub">Name one for someone you love and leave a message of hope. Every star gets its own number and its own place in the Ballymun sky, and it never goes out. From &euro;5.</p>
             </div>
-            <div className="count-pill reveal" id="countPill"><span className="flame"></span><span><b id="lightCount">412</b> lights burning forever</span></div>
+            <div className="count-pill reveal" id="countPill"><span className="flame"></span><span id="lightCount">The first lights are waiting to be named</span></div>
           </div>
 
           <div className="lights-field reveal" id="lightsField" role="button" tabIndex="0" aria-label="Open the full Wall of Light to explore every star">
             <div className="msg-card msg-a">
-              <p>&ldquo;For my nana, who loved to sing.&rdquo;</p>
-              <span>MARY · POPPINTREE</span>
+              <p>&ldquo;Your words, written into the night sky.&rdquo;</p>
+              <span>AN EXAMPLE · YOUR STAR COULD BE HERE</span>
             </div>
             <div className="anchor an-a"></div>
-            <div className="msg-card msg-b">
-              <p>&ldquo;Keep shining, Ballymun.&rdquo;</p>
-              <span>DECLAN · SANTRY</span>
+            <span className="ex-light" aria-hidden="true"></span>
+            <div className="msg-card msg-b" id="latestCard" hidden>
+              <p id="latestMsg"></p>
+              <span id="latestBy"></span>
             </div>
-            <div className="anchor an-b"></div>
+            <div className="anchor an-b" id="latestAnchor" hidden></div>
             <span className="field-hint"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>Tap to explore the whole sky</span>
           </div>
 
