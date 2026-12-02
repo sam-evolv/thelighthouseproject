@@ -28,7 +28,7 @@ export default function CheckoutOverlay() {
             <div className="cw-star" aria-hidden="true"><span></span></div>
             <p className="co-eye">Waiting for your gift</p>
             <h3 className="co-title" id="cwTitle">Your star is ready to ignite.</h3>
-            <p className="cw-txt">Finish your donation on GoFundMe. The moment it lands, usually within a couple of minutes, your star lights up here and takes its place in the sky for good.</p>
+            <p className="cw-txt">Finish your donation on GoFundMe. The moment it goes through, your star lights up here and takes its place in the sky for good.</p>
             <p className="cw-status" id="cwStatus" aria-live="polite"><span className="cw-pulse" aria-hidden="true"></span>Watching for your gift&hellip;</p>
             <a className="btn btn-ghost cw-reopen" href="https://www.gofundme.com/f/ffrkvu-the-light-house-project/donate?amt=15" target="_blank" rel="noopener">Open GoFundMe again<span className="arr">→</span></a>
             <details className="cw-claim" id="cwClaimBox">
